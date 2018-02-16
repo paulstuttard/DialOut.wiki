@@ -29,10 +29,17 @@ Actors in the Alexa Interaction
 * Can use session data and Linked account information for longer term stateful information
 * Communicates with Alexa Service to send response to the Alexa Device
 * (can) Communicate with Authorisation Server to get User Info
-* (can) Communication with another Web Service to get User Info, if it uses the same Authorisation Server?
+* (can) Communication with another User Application Server to get User Info, if it uses the same Authorisation Server?
 
 ### User Application Server
 * Backend API provides User Data about Authenticated User if provided with Authorisation Token
 * Frontend provides user access to User Data if user can login using the details validated by Authorisation Server
 * Communicates with Authorisation Server to validate backend API Tokens and Frontend Client credentials.
+
+### Private Server
+* Server on a private network accessed via firewall some sort of Authorisation
+* Could use same authorisation as User?
+* Is a proxy for other (logical) services/devices in the private network
+* If using Authorisation Server this could control access via scope?
+* Other services include: Asterisk PBX, PVR (e.g. MythTV), Media Server (music library), Home automation
 
